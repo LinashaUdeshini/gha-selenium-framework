@@ -190,12 +190,9 @@ testng.xml                     runs the tests one after another
 ## 8. AI tools used
 
 **Claude (Anthropic)** was used for:
-1. **Creating the basic framework.** Claude generated the first version of the project structure and the first Page Object classes.
-   After that, the framework was rewritten into a simpler version that is easier to read and explain.
-2. **Writing unique XPaths.** I copied the web elements (HTML) from the pages and asked Claude to write unique XPath locators for them.
-3. **Cleaning the code.** I asked Claude to clean up the code: remove unused methods, remove duplicated code and simplify complicated parts.
-4. Reviewing the project against the assignment text (for example, checking that no credentials or personal data are in the submitted files).
-5. Explaining and fixing errors during development (missing credentials, the location popup, the price rounding difference).
+1. **Writing unique XPaths.** I copied the web elements (HTML) from the pages and asked Claude to write unique XPath locators for them.
+2. **Cleaning the code.** I asked Claude to clean up the code: remove unused methods, remove duplicated code and simplify complicated parts.
+4. Explaining and fixing errors during development (missing credentials, the location popup, the price rounding difference).
 
 **How I checked the output**
 - I ran every test against the live website and read each PASS/FAIL line.
