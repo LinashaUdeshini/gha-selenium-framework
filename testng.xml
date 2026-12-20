@@ -1,0 +1,16 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- Sequential on purpose: the tests run against the live site, so no parallel runs and no loops. -->
+<suite name="GHA DISCOVERY Suite" parallel="none">
+    <test name="Search and pricing (no login)">
+        <classes>
+            <class name="com.gha.tests.SearchTest"/>
+            <class name="com.gha.tests.PricingTest"/>
+        </classes>
+    </test>
+    <test name="Sign in and booking flow">
+        <classes>
+            <class name="com.gha.tests.SignInTest"/>
+            <class name="com.gha.tests.BookingFlowTest"/>
+        </classes>
+    </test>
+</suite>
